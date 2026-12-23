@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 2fb448223441477394eb6c10391446c5
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _MainTex: {instanceID: 0}
+  - _RampTex: {instanceID: 0}
+  - _ScratchTex: {fileID: 2800000, guid: 58dcd719672daea40a96691727ff9b2f, type: 3}
+  - _DustTex: {fileID: 2800000, guid: 56b41e0dd3609e44484c3d413c2cfc3c, type: 3}
+  - _HeavyTex: {fileID: 2800000, guid: adcdb9b5631cebc4595c3645f2b4604f, type: 3}
+  userData: Translated original GLES program; null grayscaleRamp requires render check
+  assetBundleName: 
+  assetBundleVariant: 

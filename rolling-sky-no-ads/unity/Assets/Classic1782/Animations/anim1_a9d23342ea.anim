@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: anim1_a9d23342ea
+  serializedVersion: 6
+  m_Legacy: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: -0.68438977, y: 0, z: -0, w: 0.7291164}
+        inSlope: {x: 0.6247812, y: 5.354947, z: 5.0264554, w: -0.66561157}
+        outSlope: {x: 0.6247812, y: 5.354947, z: 5.0264554, w: -0.66561157}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.033333335
+        value: {x: -0.6635637, y: 0.17849824, z: 0.16754852, w: 0.7069293}
+        inSlope: {x: 1.1520615, y: 5.0338917, z: 4.725095, w: -1.2273519}
+        outSlope: {x: 1.1520615, y: 5.0338917, z: 4.725095, w: -1.2273519}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.10000001
+        value: {x: -0.52721953, y: 0.46490029, z: 0.43638164, w: 0.56167465}
+        inSlope: {x: 2.6135006, y: 3.4310627, z: 3.2205894, w: -2.7842991}
+        outSlope: {x: 2.6135006, y: 3.4310627, z: 3.2205894, w: -2.7842991}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.23333335
+        value: {x: -0.16004266, y: 0.7089004, z: 0.6654139, w: 0.17050186}
+        inSlope: {x: 2.2580597, y: 0.61108595, z: 0.5735994, w: -2.40563}
+        outSlope: {x: 2.2580597, y: 0.61108595, z: 0.5735994, w: -2.40563}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.33333334
+        value: {x: -0.010615087, y: 0.7290287, z: 0.68430746, w: 0.01130881}
+        inSlope: {x: 0.6261487, y: 0.020362439, z: 0.019113423, w: -0.6670691}
+        outSlope: {x: 0.6261487, y: 0.020362439, z: 0.019113423, w: -0.6670691}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.4666667
+        value: {x: -0.00000009113201, y: 0.7291164, z: 0.68438977, w: 0.000000097087714}
+        inSlope: {x: 0.23504421, y: -0.0028672842, z: -0.0026911523, w: -0.25040495}
+        outSlope: {x: 0.23504421, y: -0.0028672842, z: -0.0026911523, w: -0.25040495}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.53333336
+        value: {x: 0.059475005, y: 0.726358, z: 0.6818006, w: -0.063361846}
+        inSlope: {x: 1.6580946, y: -0.1847075, z: -0.17337695, w: -1.7664554}
+        outSlope: {x: 1.6580946, y: -0.1847075, z: -0.17337695, w: -1.7664554}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.6333334
+        value: {x: 0.3025808, y: 0.6539861, z: 0.61386824, w: -0.3223552}
+        inSlope: {x: 2.8046527, y: -1.4983816, z: -1.4064658, w: -2.9879436}
+        outSlope: {x: 2.8046527, y: -1.4983816, z: -1.4064658, w: -2.9879436}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.70000005
+        value: {x: 0.4839369, y: 0.51556283, z: 0.48393637, w: -0.51556337}
+        inSlope: {x: 2.415482, y: -2.5733407, z: -2.4154825, w: -2.5733404}
+        outSlope: {x: 2.415482, y: -2.5733407, z: -2.4154825, w: -2.5733404}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.7666667
+        value: {x: 0.6138683, y: 0.32235506, z: 0.30258062, w: -0.65398616}
+        inSlope: {x: 1.4064643, y: -2.987941, z: -2.8046498, w: -1.49838}
+        outSlope: {x: 1.4064643, y: -2.987941, z: -2.8046498, w: -1.49838}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 0.90000004
+        value: {x: 0.68421036, y: 0.016693939, z: 0.015669873, w: -0.7289252}
+        inSlope: {x: 0.038837522, y: -0.95042956, z: -0.8921268, w: -0.04137579}
+        outSlope: {x: 0.038837522, y: -0.95042956, z: -0.8921268, w: -0.04137579}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 1
+        value: {x: 0.68438977, y: 8.9291004e-17, z: 8.381357e-17, w: -0.7291164}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 2
+        value: {x: 0.68438977, y: 8.9291004e-17, z: 8.381357e-17, w: -0.7291164}
+        inSlope: {x: 0, y: 0, z: 0, w: 0}
+        outSlope: {x: 0, y: 0, z: 0, w: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: level40_fuhao009
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: -0.000000009536743, y: 0.6894744, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 2
+        value: {x: -0.000000009536743, y: 0.6894744, z: 0}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: level40_fuhao009
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 2
+        time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - serializedVersion: 2
+        time: 2
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    path: level40_fuhao009
+  m_FloatCurves: []
+  m_PPtrCurves: []
+  m_SampleRate: 30
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0.000039339066, y: 0.7108496, z: -0.0051193237}
+    m_Extent: {x: 1.4852295, y: 0.20535582, z: 1.4777346}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_GenerateMotionCurves: 0
+  m_Events: []
